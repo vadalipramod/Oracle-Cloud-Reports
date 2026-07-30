@@ -1,0 +1,18 @@
+# Never commit extracted data or local artifacts
+*.csv
+*.xlsx
+*.xls
+*.xml
+*.pdf
+*.zip
+
+# BI Publisher / OTBI exports
+*.xdo
+*.catalog
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
